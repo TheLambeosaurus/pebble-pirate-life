@@ -71,8 +71,9 @@ void paint_clock(struct tm *now,int battery,int coins,const char *label) {
   int top=PBL_IF_ROUND_ELSE(10,6);
   text(W/2,top,date,7,PAPER);
   int h=now->tm_hour;
-  if (!clock_is_24h_style()) h=h%12?h%12:12;
-  bool lead=clock_is_24h_style() || h>=10;
+  h=(h+11)%12+1;
+  bool lead=h>=10;
+  text(W/2+(lead?62:51),top+30,now->tm_hour<12?"AM":"PM",6,PAPER);
   int x=W/2-(lead?52:40);
   clock_digits(h,now->tm_min,lead,x+2,top+14,INK);
   clock_digits(h,now->tm_min,lead,x,top+12,LIGHT);

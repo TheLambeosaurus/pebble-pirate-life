@@ -1,6 +1,6 @@
 # Pirate Life
 
-An offline Pebble watchface that sails a new voyage every hour. The pirate ship carries a skull and crossbones on its mainsail, a stern lantern, seven gun ports and a fluttering pennant. The upper sky shows your watch's 12- or 24-hour time, weekday and date. Below the waterline are your battery gauge, current encounter and saved doubloons.
+An offline Pebble watchface that sails a new voyage every hour. The pirate ship carries a skull and crossbones on its mainsail, a stern lantern, seven gun ports and a fluttering pennant. The upper sky shows a 12-hour clock with AM or PM, the weekday and date. Below the waterline are your battery gauge, current encounter and saved doubloons.
 
 **[Download Pirate Life for Pebble (.pbw)](https://github.com/TheLambeosaurus/pebble-pirate-life/releases/latest/download/pebble-pirate-life.pbw)** · [All releases](https://github.com/TheLambeosaurus/pebble-pirate-life/releases)
 
