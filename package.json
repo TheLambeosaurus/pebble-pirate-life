@@ -1,0 +1,16 @@
+{
+  "name": "pebble-pirate-life",
+  "author": "MakeAwesomeHappen",
+  "version": "1.0.0",
+  "private": true,
+  "keywords": ["pebble-app"],
+  "pebble": {
+    "displayName": "Pirate Life",
+    "uuid": "92a13209-1c6a-4e7c-a187-337e97ef493a",
+    "sdkVersion": "3",
+    "manifestVersion": 1,
+    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "emery", "flint", "gabbro"],
+    "watchapp": {"watchface": true},
+    "resources": {"media": []}
+  }
+}
